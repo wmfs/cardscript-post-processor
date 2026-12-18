@@ -1,3 +1,30 @@
+## [1.12.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.11.1...v1.12.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** fix conventionalcommit versions [sc-34125] ([7b36262](https://github.com/wmfs/cardscript-post-processor/commit/7b36262e8aa61525da757cdd8934403e8ca28195))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#192](https://github.com/wmfs/cardscript-post-processor/issues/192)) ([f5467dc](https://github.com/wmfs/cardscript-post-processor/commit/f5467dcf92ef86fb48a113ba474ae39e664a0cde))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#197](https://github.com/wmfs/cardscript-post-processor/issues/197)) ([544114b](https://github.com/wmfs/cardscript-post-processor/commit/544114bc219734591dc8214b907377a47a094407))
+* **deps-dev:** update dependency @wmfs/cardscript-extract-defaults to v1.64.1 ([#183](https://github.com/wmfs/cardscript-post-processor/issues/183)) ([be454f4](https://github.com/wmfs/cardscript-post-processor/commit/be454f4d8db2910b23a4fe8430805526d7ba7e9e))
+* **deps-dev:** update dependency @wmfs/cardscript-extract-defaults to v1.67.0 ([#194](https://github.com/wmfs/cardscript-post-processor/issues/194)) ([4ed40f2](https://github.com/wmfs/cardscript-post-processor/commit/4ed40f2717631eb4c5d9d34e8da22cdece8681f3))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.0 ([#185](https://github.com/wmfs/cardscript-post-processor/issues/185)) ([5cd6e1c](https://github.com/wmfs/cardscript-post-processor/commit/5cd6e1c54bcda78d23f5289c2d6212696a587590))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.1 ([#190](https://github.com/wmfs/cardscript-post-processor/issues/190)) ([a50465b](https://github.com/wmfs/cardscript-post-processor/commit/a50465b79872354e74eb99b60151630dd9843d65))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#198](https://github.com/wmfs/cardscript-post-processor/issues/198)) ([d5c589e](https://github.com/wmfs/cardscript-post-processor/commit/d5c589ea887231474a70eec07de1bdb64f86c36b))
+* **deps-dev:** update dependency mocha to v12 ([#186](https://github.com/wmfs/cardscript-post-processor/issues/186)) ([05c12eb](https://github.com/wmfs/cardscript-post-processor/commit/05c12eb4fca4a3a57938a13886997f3939a7393a))
+* **deps-dev:** update dependency mocha to v12.0.1 ([#187](https://github.com/wmfs/cardscript-post-processor/issues/187)) ([536bdc6](https://github.com/wmfs/cardscript-post-processor/commit/536bdc6b910e2395eb5fb00a466ac49b4429a1bb))
+* **deps-dev:** update dependency mocha to v12.0.2 ([#188](https://github.com/wmfs/cardscript-post-processor/issues/188)) ([93130da](https://github.com/wmfs/cardscript-post-processor/commit/93130da283eebecc71d7353e2ea7f63e509c388e))
+* **deps-dev:** update dependency mocha to v12.0.3 ([#189](https://github.com/wmfs/cardscript-post-processor/issues/189)) ([9065948](https://github.com/wmfs/cardscript-post-processor/commit/906594879f42a3e954cce3b15cb208536b5efa2c))
+* **deps-dev:** update dependency semantic-release to v26 ([#199](https://github.com/wmfs/cardscript-post-processor/issues/199)) ([aefffd5](https://github.com/wmfs/cardscript-post-processor/commit/aefffd5e7a0a8bb5e4477f42e5d38e3344498a69))
+* **deps-dev:** update devdependencies (non-major) ([#200](https://github.com/wmfs/cardscript-post-processor/issues/200)) ([4c73cd5](https://github.com/wmfs/cardscript-post-processor/commit/4c73cd554baf4fc4514886537c06c48659e390a2))
+* **deps:** update dependency @wmfs/cardscript-schema to v1.48.0 ([#201](https://github.com/wmfs/cardscript-post-processor/issues/201)) ([7a798d1](https://github.com/wmfs/cardscript-post-processor/commit/7a798d1bd885d87dc5ef557757fc1df3bb18fcfc))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([ed41cf7](https://github.com/wmfs/cardscript-post-processor/commit/ed41cf75058b39ab1fbb40c3642f5043b5087430))
+* use github-app-token orb for release token [sc-34101] ([#193](https://github.com/wmfs/cardscript-post-processor/issues/193)) ([5f28c59](https://github.com/wmfs/cardscript-post-processor/commit/5f28c591bfa3ca1505b380c92d8ac039d5e74a4f))
+* use shared renovate preset [sc-34117] ([#191](https://github.com/wmfs/cardscript-post-processor/issues/191)) ([f0ba9aa](https://github.com/wmfs/cardscript-post-processor/commit/f0ba9aa1819a489ceac8450de326cbeb8b0ceb0b))
+* use wmfs/tymly-ci@1 [sc-34622] ([#196](https://github.com/wmfs/cardscript-post-processor/issues/196)) ([cc2cbeb](https://github.com/wmfs/cardscript-post-processor/commit/cc2cbeb5299ff04249bfe7450bb6dca547a25ca1))
+
 ## [1.11.1](https://github.com/wmfs/cardscript-post-processor/compare/v1.11.0...v1.11.1) (2026-08-14)
 
 ## [1.11.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.10.0...v1.11.0) (2025-11-25)
