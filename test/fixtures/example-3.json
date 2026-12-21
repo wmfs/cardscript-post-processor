@@ -11,7 +11,8 @@
       "title": "Identifying Information",
       "items": [
         {
-          "type": "Input.TelephoneNumber",
+          "type": "Input.Text",
+          "style": "tel",
           "id": "telNum",
           "title": "Telephone number",
           "spacing": "medium"
