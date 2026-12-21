@@ -1,0 +1,61 @@
+{
+  "templateMeta": {
+    "name": "an-example-form",
+    "title": "An example form",
+    "category": "prevention"
+  },
+  "type": "AdaptiveCard",
+  "body": [
+    {
+      "type": "Container",
+      "bordered": true,
+      "showWhen": "data.allowLookup",
+      "items": [
+        {
+          "id": "filter",
+          "type": "Input.Text",
+          "title": "Filter",
+          "spacing": "medium"
+        },
+        {
+          "type": "ActionSet",
+          "actionStyle": "buttons",
+          "horizontalAlignment": "right",
+          "actions": [
+            {
+              "type": "Action.ApiLookup",
+              "id": "lookup",
+              "title": "Search",
+              "stateMachineName": "tymly_search_1_0",
+              "input": {
+                "filter": "$.filter"
+              },
+              "ctxPaths": {
+                "results": "results",
+                "totalHits": "results.length"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lookupList",
+          "type": "List",
+          "lookup": "lookup",
+          "selectionType": "multi",
+          "rowKey": "name",
+          "templates": {
+            "label": "{{item.name}}"
+          }
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Submit"
+    }
+  ],
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.0"
+}
