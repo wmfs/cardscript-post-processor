@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.12.0...v1.13.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps:** update dependency @wmfs/cardscript-schema to v1.50.0 ([#202](https://github.com/wmfs/cardscript-post-processor/issues/202)) ([6220289](https://github.com/wmfs/cardscript-post-processor/commit/6220289e28cb45424cc0266b68d39f313039cb40))
+
 ## [1.12.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.11.1...v1.12.0) (2026-12-18)
 
 ### Build system dependencies :hammer:
