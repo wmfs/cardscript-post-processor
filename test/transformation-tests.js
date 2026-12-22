@@ -184,81 +184,35 @@ const tests = [
     }
   },
   {
-    cardscript: require('./fixtures/example-api-lookup.json'),
+    // A lookup (sc-35263): its search field and results list are ordinary inputs, kept while shown
+    cardscript: require('./fixtures/example-lookup.json'),
     input: {
       allowLookup: true,
-      lookup: {
-        loading: false,
-        pagination: {
-          limit: 10,
-          offset: 0,
-          page: 1,
-          totalPages: 0
-        },
-        params: {
-          filter: 'Homer',
-          lookupList: [{ name: 'Homer' }]
-        },
-        results: [],
-        summary: { totalHits: 0 }
-      }
+      filter: 'Homer',
+      lookupList: [{ name: 'Homer' }],
+      lookup: { results: [{ name: 'Homer' }], summary: { totalHits: 1 }, searched: true }
     },
     output: {
       allowLookup: true,
-      lookup: {
-        loading: false,
-        pagination: {
-          limit: 10,
-          offset: 0,
-          page: 1,
-          totalPages: 0
-        },
-        params: {
-          filter: 'Homer',
-          lookupList: [{ name: 'Homer' }]
-        },
-        results: [],
-        summary: { totalHits: 0 }
-      }
+      filter: 'Homer',
+      lookupList: [{ name: 'Homer' }],
+      lookup: { results: [{ name: 'Homer' }], summary: { totalHits: 1 }, searched: true }
     }
   },
   {
-    cardscript: require('./fixtures/example-api-lookup.json'),
+    // ...and put back to their defaults when the search is hidden, like any hidden input. So is the lookup's state
+    cardscript: require('./fixtures/example-lookup.json'),
     input: {
       allowLookup: false,
-      lookup: {
-        loading: false,
-        pagination: {
-          limit: 10,
-          offset: 0,
-          page: 1,
-          totalPages: 0
-        },
-        params: {
-          filter: 'Homer',
-          lookupList: [{ name: 'Homer' }]
-        },
-        results: [],
-        summary: { totalHits: 0 }
-      }
+      filter: 'Homer',
+      lookupList: [{ name: 'Homer' }],
+      lookup: { results: [{ name: 'Homer' }], summary: { totalHits: 1 }, searched: true }
     },
     output: {
       allowLookup: false,
-      lookup: {
-        loading: false,
-        pagination: {
-          limit: 10,
-          offset: 0,
-          page: 1,
-          totalPages: 0
-        },
-        params: {
-          filter: 'Homer',
-          lookupList: [{ name: 'Homer' }]
-        },
-        results: [],
-        summary: { totalHits: 0 }
-      }
+      filter: null,
+      lookupList: [],
+      lookup: { results: [], summary: { totalHits: 0 }, pagination: { page: 1, offset: 0, limit: null, totalPages: 0 }, loading: false, searched: false }
     }
   },
   {
@@ -328,4 +282,14 @@ describe('Run some Cardscript-post-processor conversions', function () {
       // expect(nullValues.sort()).to.eql(removed.sort())
     })
   }
+})
+
+describe('Hidden lookup with no starting state (sc-35263)', () => {
+  it('is left alone, so data.<id> never becomes null', () => {
+    const cardscript = require('./fixtures/example-lookup.json')
+    const lookup = { results: [{ name: 'Homer' }], searched: true }
+    const [data] = processor(cardscript, { allowLookup: false, filter: 'Homer', lookup }, { rootView: { filter: null } })
+    expect(data.lookup).to.eql(lookup)
+    expect(data.filter).to.equal(null)
+  })
 })
