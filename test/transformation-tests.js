@@ -200,7 +200,7 @@ const tests = [
     }
   },
   {
-    // ...and put back to their defaults when the search is hidden, like any hidden input. The lookup's state is left alone
+    // ...and put back to their defaults when the search is hidden, like any hidden input. So is the lookup's state
     cardscript: require('./fixtures/example-lookup.json'),
     input: {
       allowLookup: false,
@@ -212,7 +212,7 @@ const tests = [
       allowLookup: false,
       filter: null,
       lookupList: [],
-      lookup: { results: [{ name: 'Homer' }], summary: { totalHits: 1 }, searched: true }
+      lookup: { results: [], summary: { totalHits: 0 }, pagination: { page: 1, offset: 0, limit: null, totalPages: 0 }, loading: false, searched: false }
     }
   },
   {
