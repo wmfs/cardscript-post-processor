@@ -283,3 +283,13 @@ describe('Run some Cardscript-post-processor conversions', function () {
     })
   }
 })
+
+describe('Hidden lookup with no starting state (sc-35263)', () => {
+  it('is left alone, so data.<id> never becomes null', () => {
+    const cardscript = require('./fixtures/example-lookup.json')
+    const lookup = { results: [{ name: 'Homer' }], searched: true }
+    const [data] = processor(cardscript, { allowLookup: false, filter: 'Homer', lookup }, { rootView: { filter: null } })
+    expect(data.lookup).to.eql(lookup)
+    expect(data.filter).to.equal(null)
+  })
+})
