@@ -23,7 +23,7 @@
           "horizontalAlignment": "right",
           "actions": [
             {
-              "type": "Action.ApiLookup",
+              "type": "Action.Execute",
               "id": "lookup",
               "title": "Search",
               "stateMachineName": "tymly_search_1_0",
