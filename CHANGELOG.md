@@ -1,3 +1,9 @@
+## [1.15.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.14.0...v1.15.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: move cards to independent inputs and Action.ApiLookup ([#205](https://github.com/wmfs/cardscript-post-processor/issues/205)) ([558c29e](https://github.com/wmfs/cardscript-post-processor/commit/558c29e51ba097feeacdc5330c5c341eef2e2460))
+
 ## [1.14.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.13.0...v1.14.0) (2026-12-22)
 
 ### Build system dependencies :hammer:
