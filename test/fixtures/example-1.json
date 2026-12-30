@@ -21,7 +21,7 @@
           "text": "Your Details"
         },
         {
-          "type": "Input.Name",
+          "type": "Input.Text",
           "title": "Your name",
           "id": "name",
           "spacing": "large",
@@ -32,7 +32,8 @@
           }
         },
         {
-          "type": "Input.TelephoneNumber",
+          "type": "Input.Text",
+          "style": "tel",
           "id": "phoneNumber",
           "placeholder": "Phone Number",
           "spacing": "large"
