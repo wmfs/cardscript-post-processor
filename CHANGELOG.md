@@ -1,3 +1,10 @@
+## [1.16.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.15.0...v1.16.0) (2026-12-30)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#207](https://github.com/wmfs/cardscript-post-processor/issues/207)) ([1d9ea37](https://github.com/wmfs/cardscript-post-processor/commit/1d9ea37a222a0a8383dbdb684288cc46a61a836f))
+* **deps:** update dependency @wmfs/cardscript-schema to v1.58.0 ([#206](https://github.com/wmfs/cardscript-post-processor/issues/206)) ([227a9b5](https://github.com/wmfs/cardscript-post-processor/commit/227a9b5f7ebb161b8b8b4b03a39be355fb6b5fe8))
+
 ## [1.15.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.14.0...v1.15.0) (2026-12-22)
 
 ### New Feature(s) :rocket:
