@@ -1,3 +1,9 @@
+## [1.18.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.17.0...v1.18.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34883] Input.Text, Email, TelephoneNumber and Name: style, autocomplete, character count and schema clean-up ([#203](https://github.com/wmfs/cardscript-post-processor/issues/203)) ([c8077cd](https://github.com/wmfs/cardscript-post-processor/commit/c8077cdb5e48200b9e424bf9c349306ada235b67))
+
 ## [1.17.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.16.0...v1.17.0) (2026-12-30)
 
 ### New Feature(s) :rocket:
