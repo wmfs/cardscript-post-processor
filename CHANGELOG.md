@@ -1,3 +1,28 @@
+## [1.17.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.16.0...v1.17.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Clear hidden follow-ups, including follow-ups of follow-ups ([#208](https://github.com/wmfs/cardscript-post-processor/issues/208)) ([08c4fe3](https://github.com/wmfs/cardscript-post-processor/commit/08c4fe3b486ab8bd4a1d3ef500cb6668937c11a7))
+
+## [1.16.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.15.0...v1.16.0) (2026-12-30)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#207](https://github.com/wmfs/cardscript-post-processor/issues/207)) ([1d9ea37](https://github.com/wmfs/cardscript-post-processor/commit/1d9ea37a222a0a8383dbdb684288cc46a61a836f))
+* **deps:** update dependency @wmfs/cardscript-schema to v1.58.0 ([#206](https://github.com/wmfs/cardscript-post-processor/issues/206)) ([227a9b5](https://github.com/wmfs/cardscript-post-processor/commit/227a9b5f7ebb161b8b8b4b03a39be355fb6b5fe8))
+
+## [1.15.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.14.0...v1.15.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: move cards to independent inputs and Action.ApiLookup ([#205](https://github.com/wmfs/cardscript-post-processor/issues/205)) ([558c29e](https://github.com/wmfs/cardscript-post-processor/commit/558c29e51ba097feeacdc5330c5c341eef2e2460))
+
+## [1.14.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.13.0...v1.14.0) (2026-12-22)
+
+### Build system dependencies :hammer:
+
+* **deps:** update dependency @wmfs/cardscript-schema to v1.56.0 ([#204](https://github.com/wmfs/cardscript-post-processor/issues/204)) ([66695dc](https://github.com/wmfs/cardscript-post-processor/commit/66695dc7a4c21ab6457cd98993c7724abbde0fc6))
+
 ## [1.13.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.12.0...v1.13.0) (2026-12-21)
 
 ### Build system dependencies :hammer:
