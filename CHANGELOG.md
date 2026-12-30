@@ -1,3 +1,9 @@
+## [1.17.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.16.0...v1.17.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Clear hidden follow-ups, including follow-ups of follow-ups ([#208](https://github.com/wmfs/cardscript-post-processor/issues/208)) ([08c4fe3](https://github.com/wmfs/cardscript-post-processor/commit/08c4fe3b486ab8bd4a1d3ef500cb6668937c11a7))
+
 ## [1.16.0](https://github.com/wmfs/cardscript-post-processor/compare/v1.15.0...v1.16.0) (2026-12-30)
 
 ### Build system dependencies :hammer:
